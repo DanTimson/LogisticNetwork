@@ -1,0 +1,27 @@
+[
+  {
+    "label": "feeder",
+    "method": "feeder",
+    "names": [
+      "100_nodes_1",
+      "150_nodes_3",
+      "50_nodes_2",
+      "100_nodes_2",
+      "100_nodes_3",
+      "150_nodes_1",
+      "150_nodes_2"
+    ],
+    "args": [
+      "--seed",
+      "142",
+      "--hubs",
+      "10",
+      "--pool-factor",
+      "1.14",
+      "--steps",
+      "4",
+      "--round-up",
+      ".65"
+    ]
+  }
+]

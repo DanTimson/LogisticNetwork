@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+work/*.tmp
+work/lock
+work/STOP
+experiments/
+portfolios/
+replay/
+replays/
+methods/reroute/reroute

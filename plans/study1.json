@@ -1,0 +1,82 @@
+[
+  {
+    "label": "residual",
+    "method": "residual",
+    "names": [
+      "100_nodes_1",
+      "150_nodes_3",
+      "50_nodes_2",
+      "30_nodes_2"
+    ],
+    "args": [
+      "--seed",
+      "42",
+      "--pool-factor",
+      "1.04",
+      "--hubs",
+      "12",
+      "--sweeps",
+      "2"
+    ]
+  },
+  {
+    "label": "reroute",
+    "method": "reroute",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_2",
+      "100_nodes_1",
+      "150_nodes_3",
+      "Europe Russia"
+    ],
+    "args": [
+      "42",
+      "2"
+    ]
+  },
+  {
+    "label": "star",
+    "method": "star",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_2",
+      "100_nodes_1",
+      "Europe Russia",
+      "20_nodes_7"
+    ],
+    "initial": "experiments/round10/stage1/solutions",
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "12",
+      "--edges",
+      "160",
+      "--nodes",
+      "3"
+    ]
+  },
+  {
+    "label": "block",
+    "method": "block",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_2",
+      "100_nodes_1",
+      "20_nodes_7"
+    ],
+    "initial": "experiments/round10/stage1/solutions",
+    "args": [
+      "--seed",
+      "107",
+      "--steps",
+      "4",
+      "--groups",
+      "3",
+      "--moves",
+      "32",
+      "--nodes",
+      "2"
+    ]
+  }
+]
