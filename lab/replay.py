@@ -22,6 +22,7 @@ def main():
     if a.out.exists(): ap.error('Use a new empty run directory')
     out=a.out.resolve();out.mkdir(parents=True)
     recipes=json.loads((a.portfolio/'recipes.json').read_text()); names=a.names or list(REFS)
+    expected_cost={r['name']:float(r['cost']) for r in csv.DictReader(open(a.portfolio/'winners.csv'))}
     if not set(names)<=set(REFS) or len(set(names))!=len(names) or a.workers<1: ap.error('Invalid names/workers')
     env={**os.environ,**ENV,'PATH':str(Path(sys.executable).parent)+os.pathsep+os.environ['PATH']}
     def run(cmd,log,cwd=None):
@@ -49,8 +50,9 @@ def main():
             orig=ROOT/folder/f
             if digest(orig)!=sha: raise ValueError(f'Frozen source hash differs: {orig}')
             (dest/f).parent.mkdir(exist_ok=True,parents=True);shutil.copyfile(orig,dest/f)
-        if (dest/'methods/reroute/reroute.cpp').exists():
-            run(['g++','-std=c++17','-O3',dest/SRC['reroute'],'-o',dest/'reroute'],dest/'build.log')
+        for method in ('reroute','shake'):
+            if (dest/SRC[method]).exists():
+                run(['g++','-std=c++17','-O3',dest/SRC[method],'-o',dest/method],dest/f'build-{method}.log')
     (out/'solutions').mkdir()
     def one(name):
         folder=out/'cases'/name;folder.mkdir(parents=True);curr=None
@@ -61,12 +63,14 @@ def main():
             cmd=method_cmd(copies[st['sources']],st['method'],name,st['args'],target,curr)
             run(cmd,folder/f'{i}.log');curr=target
         dst=out/'solutions'/f'{name}.csv';shutil.copyfile(curr,dst);res=verified(name,dst)
-        return dict(name=name,cost=res['cost'],tier=REFS[name]['tier'],score=round(float(REFS[name]['baseline'])/res['cost'],5),
+        return dict(name=name,cost=res['cost'],expected_cost=expected_cost[name],cost_difference_pct=100*(res['cost']/expected_cost[name]-1),tier=REFS[name]['tier'],score=round(float(REFS[name]['baseline'])/res['cost'],5),
                     identical=digest(dst)==recipes[name]['sha256'])
     with ThreadPoolExecutor(a.workers) as pool:
         rows=list(pool.map(one,names))
     (out/'results.json').write_text(json.dumps(rows,indent=2)+'\n')
     print(len(rows),'revalidated;',sum(r['identical'] for r in rows),'byte identical')
+    if set(names)!=set(REFS):
+        for r in rows: print(f"{r['name']}: {r['expected_cost']:.5f} -> {r['cost']:.5f}; cost difference {r['cost_difference_pct']:+.5f}%")
     if set(names)==set(REFS):
         run(['python3',CONTEST/'score.py','-s',out/'solutions','--csv',out/'official.csv'],out/'score.txt')
         scored=list(csv.DictReader(open(out/'official.csv')))

@@ -1,0 +1,78 @@
+[
+  {
+    "label": "lnsB",
+    "method": "lns",
+    "names": [
+      "30_nodes_1",
+      "30_nodes_2",
+      "30_nodes_3",
+      "30_nodes_4",
+      "30_nodes_5",
+      "30_nodes_6",
+      "30_nodes_7",
+      "50_nodes_1",
+      "50_nodes_2",
+      "50_nodes_3",
+      "50_nodes_4",
+      "50_nodes_5",
+      "Germany",
+      "United Kingdom",
+      "Illinois_USA"
+    ],
+    "initial": "portfolios/hubwide/solutions",
+    "args": [
+      "--size",
+      "120",
+      "--steps",
+      "40",
+      "--nodes",
+      "2",
+      "--seed",
+      "87",
+      "--blocks",
+      "alternate"
+    ]
+  },
+  {
+    "label": "lnsA",
+    "method": "lns",
+    "names": [
+      "10_nodes_1",
+      "10_nodes_10",
+      "10_nodes_2",
+      "10_nodes_3",
+      "10_nodes_4",
+      "10_nodes_5",
+      "10_nodes_6",
+      "10_nodes_7",
+      "10_nodes_8",
+      "10_nodes_9",
+      "Denmark",
+      "Belgium",
+      "Netherlands",
+      "Hungary",
+      "20_nodes_1",
+      "20_nodes_2",
+      "20_nodes_3",
+      "20_nodes_4",
+      "20_nodes_5",
+      "20_nodes_6",
+      "20_nodes_7",
+      "Ohio_USA",
+      "Georgia_USA"
+    ],
+    "initial": "portfolios/hubwide/solutions",
+    "args": [
+      "--size",
+      "140",
+      "--steps",
+      "20",
+      "--nodes",
+      "4",
+      "--seed",
+      "87",
+      "--blocks",
+      "old"
+    ]
+  }
+]

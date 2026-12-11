@@ -22,7 +22,7 @@ sys.path.insert(0, str(CONTEST))
 from validator import evaluate, load_solution, load_instance
 
 ENV = dict(OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1', PYTHONHASHSEED='0', PYTHONDONTWRITEBYTECODE='1', LC_ALL='C')
-SRC = {'block':'methods/block/block.py', 'star':'methods/star/star.py', 'residual':'methods/residual/plan.py', 'feeder':'methods/feeder/feeder.py', 'reroute':'methods/reroute/reroute.cpp'}
+SRC = {'block':'methods/block/block.py', 'star':'methods/star/star.py', 'hubset':'methods/hubset/hubset.py', 'design':'methods/design/design.py', 'lns':'methods/lns/lns.py', 'trucklp':'methods/trucklp/cancel.py', 'residual':'methods/residual/plan.py', 'feeder':'methods/feeder/feeder.py', 'reroute':'methods/reroute/reroute.cpp', 'shake':'methods/shake/shake.cpp', 'window':'methods/window/window.py'}
 REFS = {r['name']: r for r in csv.DictReader(open(CONTEST / 'reference_values.csv'))}
 
 
@@ -56,7 +56,12 @@ def verified(name, csv_file):
 
 
 def source_files(methods):
-    return [SRC[k] for k in sorted(methods)] + ['contest/validator.py','contest/score.py','lab/run.py','requirements.txt']
+    srcs = [SRC[k] for k in sorted(methods)]
+    if 'window' in methods and SRC['design'] not in srcs:
+        srcs.append(SRC['design'])
+    if 'shake' in methods and SRC['reroute'] not in srcs:
+        srcs.append(SRC['reroute'])
+    return srcs + (['improve.py'] if 'lns' in methods else []) + ['contest/validator.py','contest/score.py','lab/run.py','requirements.txt']
 
 
 def snapshot(out, spec, plan_path):
@@ -72,14 +77,14 @@ def snapshot(out, spec, plan_path):
         for f in files:
             (snap/f).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT/f, snap/f)
-        compiler = ['g++', '-std=c++17', '-O3', str(snap/SRC['reroute']), '-o', str(snap/'reroute')]
-        if 'reroute' in methods:
-            subprocess.run(compiler, check=True)
+        builds = [['g++', '-std=c++17', '-O3', str(snap/SRC[m]), '-o', str(snap/m)] for m in sorted(methods & {'reroute', 'shake'})]
+        for command in builds:
+            subprocess.run(command, check=True)
         config = dict(plan=spec, path=short(plan_path), sources={f:digest(snap/f) for f in files},
                       created_at=now(), env=ENV, python=sys.version, platform=platform.platform(),
                       pip=subprocess.check_output([sys.executable,'-m','pip','freeze'], text=True).splitlines(),
                       compiler=subprocess.check_output(['g++','--version'],text=True).splitlines()[0],
-                      build=compiler if 'reroute' in methods else None,
+                      build=builds,
                       cpu=next((x.split(':')[-1].strip() for x in Path('/proc/cpuinfo').read_text().splitlines() if x.startswith('model name')), None))
         write_json(manifest_path, config)
     return snap
@@ -87,12 +92,12 @@ def snapshot(out, spec, plan_path):
 
 def method_cmd(snap, method, name, args, candidate, initial_file):
     folder = str(CONTEST / 'data' / REFS[name]['group'] / name)
-    if method == 'reroute':
+    if method in ('reroute', 'shake'):
         if initial_file is not None:
-            raise ValueError('reroute starts from raw data')
-        return [str(snap/'reroute'), folder, str(candidate), *args]
+            raise ValueError(f'{method} starts from raw data')
+        return [str(snap/method), folder, str(candidate), *args]
     cmd = [sys.executable, str(snap/SRC[method]), '--instance', folder, '--output', str(candidate)]
-    if method in ('block','star'):
+    if method in ('block','star','hubset','design','lns','trucklp','window'):
         if initial_file is None:
             raise ValueError(f'{method} requires --input')
         cmd += ['--input', str(initial_file)]

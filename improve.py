@@ -38,9 +38,10 @@ def choose(routes, prices, step):
     return list(dict.fromkeys(selected + related + keys))[:140]
 
 
-def improve(instance, routes, step):
+def improve(instance, routes, step, *, selected=None, node_limit=1, direct_covers=False):
     offices, demand, prices = instance
-    selected = choose(routes, prices, step)
+    if selected is None:
+        selected = choose(routes, prices, step)
     fixed, transit = Counter(), Counter()
     for k, parts in routes.items():
         if k in selected:
@@ -125,6 +126,22 @@ def improve(instance, routes, step):
         + list(remaining.values())
         + [spare[e] for e in arcs]
     )
+    if direct_covers:
+        # If d exceeds the outside traffic's spare seats, saving the last
+        # direct truck requires moving its whole last load. This is a valid
+        # lower convex bound on detour volume for integer extra-trip counts.
+        edge_col = {e: len(paths) + i for i, e in enumerate(arcs)}
+        for j, p in enumerate(paths):
+            if len(p) != 2:
+                continue
+            d = demand[p]
+            b = d - spare[p]
+            count = math.ceil((b - 1e-8) / 50)
+            if count > 0:
+                tail = b - 50 * (count - 1)
+                add(len(rhs), j, 1)
+                add(len(rhs), edge_col[p], -tail)
+                rhs.append(d - tail * count)
     lower = rhs[: len(selected)] + [-np.inf] * (len(rhs) - len(selected))
     mat = coo_matrix((values, (rows, cols)), shape=(len(rhs), len(costs))).tocsr()
     model = hs.Highs()
@@ -137,7 +154,7 @@ def improve(instance, routes, step):
         output_flag=False,
         threads=1,
         random_seed=42,
-        mip_max_nodes=1,
+        mip_max_nodes=node_limit,
         mip_rel_gap=0.00001,
     ).items():
         check(model.setOptionValue(key, value))

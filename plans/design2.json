@@ -1,0 +1,51 @@
+[
+  {
+    "label": "globalB",
+    "method": "design",
+    "names": [
+      "50_nodes_3",
+      "50_nodes_5",
+      "50_nodes_4",
+      "50_nodes_1",
+      "30_nodes_3",
+      "50_nodes_2",
+      "30_nodes_6",
+      "30_nodes_7",
+      "30_nodes_4",
+      "30_nodes_5",
+      "Italy",
+      "30_nodes_1",
+      "Illinois_USA",
+      "Germany",
+      "United Kingdom",
+      "Sweden",
+      "30_nodes_2",
+      "California_USA",
+      "Spain",
+      "Texas_USA"
+    ],
+    "args": [
+      "--seed",
+      "713",
+      "--steps",
+      "5",
+      "--hubs",
+      "4",
+      "--two",
+      "1",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "12000"
+    ],
+    "initial": "portfolios/refit1/solutions"
+  }
+]

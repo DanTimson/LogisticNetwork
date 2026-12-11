@@ -1,0 +1,76 @@
+[
+  {
+    "label": "globalC",
+    "method": "design",
+    "names": [
+      "100_nodes_1",
+      "Europe Russia"
+    ],
+    "args": [
+      "--allow-large",
+      "--seed",
+      "259",
+      "--steps",
+      "1",
+      "--hubs",
+      "2",
+      "--two",
+      "0",
+      "--free",
+      "80",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "128",
+      "--dive",
+      "1",
+      "--lp-iterations",
+      "3200"
+    ],
+    "initial": "portfolios/design2/solutions"
+  },
+  {
+    "label": "shake",
+    "method": "shake",
+    "names": [
+      "Europe Russia",
+      "100_nodes_1",
+      "100_nodes_2",
+      "100_nodes_3",
+      "150_nodes_1",
+      "150_nodes_2",
+      "150_nodes_3"
+    ],
+    "args": [
+      "131",
+      "20"
+    ]
+  },
+  {
+    "label": "priceLP",
+    "method": "trucklp",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_2",
+      "Germany",
+      "20_nodes_7"
+    ],
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "2",
+      "--tries",
+      "32",
+      "--hubs",
+      "7",
+      "--extra",
+      "2",
+      "--iterations",
+      "3500"
+    ],
+    "initial": "portfolios/design2/solutions"
+  }
+]

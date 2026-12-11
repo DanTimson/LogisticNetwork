@@ -1,5 +1,7 @@
 # Logistics contest · laptop run
 
+For the later two-worker experiments, validated portfolios, replay instructions and authorship notes, see [EXPERIMENTS.md](EXPERIMENTS.md). The instructions below describe the preserved legacy solver.
+
 Use Ubuntu 24.04 in WSL, preferably under your Linux home directory. The archive includes the data, course validator and packer, the original pilot, and a completed first round. Run from this directory. Python 3.12, venv and g++ are needed for a full replay.
 
 ```bash

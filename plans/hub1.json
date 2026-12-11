@@ -1,0 +1,50 @@
+[
+  {
+    "label": "hubpair",
+    "method": "hubset",
+    "names": [
+      "20_nodes_7",
+      "30_nodes_2",
+      "50_nodes_2",
+      "50_nodes_3",
+      "100_nodes_1",
+      "Europe Russia"
+    ],
+    "initial": "portfolios/feeder1/solutions",
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "20",
+      "--edges",
+      "100",
+      "--width",
+      "2",
+      "--nodes",
+      "2"
+    ]
+  },
+  {
+    "label": "star",
+    "method": "star",
+    "names": [
+      "20_nodes_7",
+      "30_nodes_2",
+      "50_nodes_2",
+      "50_nodes_3",
+      "100_nodes_1",
+      "Europe Russia"
+    ],
+    "initial": "portfolios/feeder1/solutions",
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "20",
+      "--edges",
+      "180",
+      "--nodes",
+      "3"
+    ]
+  }
+]

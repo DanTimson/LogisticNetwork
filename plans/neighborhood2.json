@@ -1,0 +1,106 @@
+[
+  {
+    "label": "frontier",
+    "method": "design",
+    "initial": "portfolios/design3/solutions",
+    "names": [
+      "30_nodes_5",
+      "50_nodes_2",
+      "50_nodes_3",
+      "Germany"
+    ],
+    "args": [
+      "--seed",
+      "274",
+      "--steps",
+      "2",
+      "--nodes",
+      "3",
+      "--hubs",
+      "5",
+      "--two",
+      "2",
+      "--free",
+      "120",
+      "--radius",
+      "2",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "4",
+      "--lp-iterations",
+      "12000",
+      "--frontier",
+      "12",
+      "--trust-radius",
+      "16"
+    ]
+  },
+  {
+    "label": "control",
+    "method": "design",
+    "initial": "portfolios/design3/solutions",
+    "names": [
+      "30_nodes_5",
+      "50_nodes_2",
+      "50_nodes_3",
+      "Germany"
+    ],
+    "args": [
+      "--seed",
+      "274",
+      "--steps",
+      "2",
+      "--nodes",
+      "3",
+      "--hubs",
+      "5",
+      "--two",
+      "2",
+      "--free",
+      "120",
+      "--radius",
+      "2",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "4",
+      "--lp-iterations",
+      "12000"
+    ]
+  },
+  {
+    "label": "window",
+    "method": "window",
+    "initial": "portfolios/design3/solutions",
+    "names": [
+      "100_nodes_1",
+      "150_nodes_3",
+      "Europe Russia",
+      "50_nodes_2",
+      "50_nodes_5"
+    ],
+    "args": [
+      "--seed",
+      "318",
+      "--steps",
+      "16",
+      "--size",
+      "180",
+      "--hubs",
+      "6",
+      "--target-hubs",
+      "2",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cuts",
+      "128"
+    ]
+  }
+]

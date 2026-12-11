@@ -1,0 +1,88 @@
+[
+  {
+    "label": "designA",
+    "method": "design",
+    "names": [
+      "20_nodes_7",
+      "Belgium",
+      "Hungary",
+      "10_nodes_3"
+    ],
+    "initial": "portfolios/hub1/solutions",
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "2",
+      "--nodes",
+      "3",
+      "--hubs",
+      "5",
+      "--two",
+      "1",
+      "--free",
+      "0",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "2"
+    ]
+  },
+  {
+    "label": "designB",
+    "method": "design",
+    "names": [
+      "30_nodes_2",
+      "30_nodes_5",
+      "50_nodes_2"
+    ],
+    "initial": "portfolios/hub1/solutions",
+    "args": [
+      "--seed",
+      "142",
+      "--steps",
+      "2",
+      "--nodes",
+      "1",
+      "--hubs",
+      "4",
+      "--two",
+      "1",
+      "--free",
+      "80",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "2"
+    ]
+  },
+  {
+    "label": "lns",
+    "method": "lns",
+    "names": [
+      "20_nodes_7",
+      "Belgium",
+      "Hungary",
+      "30_nodes_2",
+      "30_nodes_5",
+      "50_nodes_2"
+    ],
+    "initial": "portfolios/hub1/solutions",
+    "args": [
+      "--seed",
+      "312",
+      "--steps",
+      "18",
+      "--nodes",
+      "2",
+      "--size",
+      "100",
+      "--blocks",
+      "alternate"
+    ]
+  }
+]

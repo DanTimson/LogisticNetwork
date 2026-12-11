@@ -1,0 +1,79 @@
+[
+  {
+    "label": "hub2",
+    "method": "hubset",
+    "names": [
+      "Europe Russia",
+      "100_nodes_1",
+      "100_nodes_2",
+      "100_nodes_3",
+      "150_nodes_1",
+      "150_nodes_2",
+      "150_nodes_3"
+    ],
+    "initial": "portfolios/design1/solutions",
+    "args": [
+      "--width",
+      "2",
+      "--edges",
+      "120",
+      "--nodes",
+      "2",
+      "--seed",
+      "317",
+      "--steps",
+      "120"
+    ]
+  },
+  {
+    "label": "hub3",
+    "method": "hubset",
+    "names": [
+      "Illinois_USA",
+      "30_nodes_1",
+      "30_nodes_2",
+      "30_nodes_3",
+      "30_nodes_4",
+      "30_nodes_5",
+      "30_nodes_6",
+      "30_nodes_7",
+      "California_USA",
+      "United Kingdom",
+      "Sweden",
+      "Italy",
+      "Germany",
+      "50_nodes_1",
+      "50_nodes_2",
+      "50_nodes_3",
+      "50_nodes_4",
+      "50_nodes_5",
+      "Texas_USA",
+      "Spain",
+      "Belgium",
+      "Netherlands",
+      "Hungary",
+      "20_nodes_1",
+      "20_nodes_2",
+      "20_nodes_3",
+      "20_nodes_4",
+      "20_nodes_5",
+      "20_nodes_6",
+      "20_nodes_7",
+      "Ohio_USA",
+      "Georgia_USA"
+    ],
+    "initial": "portfolios/design1/solutions",
+    "args": [
+      "--width",
+      "3",
+      "--edges",
+      "120",
+      "--nodes",
+      "3",
+      "--seed",
+      "317",
+      "--steps",
+      "60"
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "label": "globalA",
+    "method": "design",
+    "names": [
+      "Belgium",
+      "Netherlands",
+      "Hungary",
+      "20_nodes_1",
+      "20_nodes_2",
+      "20_nodes_3",
+      "20_nodes_4",
+      "20_nodes_5",
+      "20_nodes_6",
+      "20_nodes_7",
+      "Ohio_USA",
+      "Georgia_USA"
+    ],
+    "args": [
+      "--seed",
+      "671",
+      "--steps",
+      "6",
+      "--hubs",
+      "5",
+      "--two",
+      "2",
+      "--free",
+      "72",
+      "--nodes",
+      "2",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "12000"
+    ],
+    "initial": "portfolios/aroundC1/solutions"
+  },
+  {
+    "label": "smallA",
+    "method": "design",
+    "names": [
+      "10_nodes_1",
+      "10_nodes_10",
+      "10_nodes_2",
+      "10_nodes_3",
+      "10_nodes_4",
+      "10_nodes_5",
+      "10_nodes_6",
+      "10_nodes_7",
+      "10_nodes_8",
+      "10_nodes_9",
+      "Denmark"
+    ],
+    "args": [
+      "--seed",
+      "671",
+      "--steps",
+      "3",
+      "--hubs",
+      "9",
+      "--two",
+      "3",
+      "--free",
+      "0",
+      "--nodes",
+      "16",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "12000"
+    ],
+    "initial": "portfolios/aroundC1/solutions"
+  }
+]
