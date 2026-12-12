@@ -1,0 +1,58 @@
+[
+  {
+    "label": "window100",
+    "method": "window",
+    "initial": "portfolios/hubfull1/solutions",
+    "names": [
+      "100_nodes_1",
+      "100_nodes_2",
+      "100_nodes_3"
+    ],
+    "args": [
+      "--seed",
+      "320",
+      "--steps",
+      "200",
+      "--size",
+      "180",
+      "--hubs",
+      "6",
+      "--target-hubs",
+      "2",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cuts",
+      "128"
+    ]
+  },
+  {
+    "label": "window150",
+    "method": "window",
+    "initial": "portfolios/hubfull1/solutions",
+    "names": [
+      "150_nodes_1",
+      "150_nodes_2",
+      "150_nodes_3"
+    ],
+    "args": [
+      "--seed",
+      "320",
+      "--steps",
+      "300",
+      "--size",
+      "180",
+      "--hubs",
+      "6",
+      "--target-hubs",
+      "2",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cuts",
+      "128"
+    ]
+  }
+]

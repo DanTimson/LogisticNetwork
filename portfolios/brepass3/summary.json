@@ -1,0 +1,20 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "lab/portfolio.py",
+    "portfolios/brepass3",
+    "portfolios/cglobal2",
+    "experiments/brepass3/global"
+  ],
+  "created": "2026-12-12T02:21:23+03:00",
+  "inputs": [
+    "portfolios/cglobal2",
+    "experiments/brepass3/global"
+  ],
+  "points": 100.08366014492753,
+  "tier": {
+    "A": 0.991961304347826,
+    "B": 1.0038985,
+    "C": 1.00665
+  }
+}

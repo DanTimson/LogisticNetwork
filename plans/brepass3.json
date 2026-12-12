@@ -1,0 +1,51 @@
+[
+  {
+    "label": "global",
+    "method": "design",
+    "initial": "portfolios/cglobal2/solutions",
+    "names": [
+      "50_nodes_1",
+      "50_nodes_3",
+      "50_nodes_5",
+      "50_nodes_2",
+      "Illinois_USA",
+      "Italy",
+      "30_nodes_3",
+      "30_nodes_4",
+      "30_nodes_5",
+      "30_nodes_1",
+      "30_nodes_2",
+      "30_nodes_6",
+      "California_USA",
+      "Sweden",
+      "United Kingdom",
+      "50_nodes_4",
+      "30_nodes_7",
+      "Germany",
+      "Texas_USA",
+      "Spain"
+    ],
+    "args": [
+      "--seed",
+      "417",
+      "--steps",
+      "6",
+      "--hubs",
+      "6",
+      "--two",
+      "2",
+      "--free",
+      "128",
+      "--nodes",
+      "2",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "256",
+      "--dive",
+      "4",
+      "--lp-iterations",
+      "15000"
+    ]
+  }
+]

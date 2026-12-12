@@ -399,9 +399,25 @@ def step(ins, incumbent, current_cost, a, seed):
     feeders={}; base_paths=len(paths)
     if a.frontier:
         paths,feeders=feeder_frontier(ins,incumbent,paths,a.frontier,rng)
+    frontier_added=len(paths)-base_paths
+    pricing_info=None
+    if a.pricing:
+        from pricing import add_priced_paths
+        paths,pricing_info=add_priced_paths(ins,incumbent,paths,C,rounds=a.pricing,limit=a.price_limit,
+            drops=a.price_drops,spoke_limit=a.price_spokes,lp_iterations=a.lp_iterations,seed=seed)
+    dual_info = None
+    if getattr(a,'dual_steps',0):
+        from dual_bounds import augment
+        a.output.parent.mkdir(exist_ok=True,parents=True)
+        cert=a.output.parent / (a.output.name+f'.dual-{seed}.npz')
+        paths,dual_info=augment(a.instance,paths,a.dual_steps,a.dual_pools,seed,cert)
     m = Master(ins,paths,incumbent,a.radius,seed,a.lp_iterations)
     log = dict(seed=seed, paths=len(paths), edges=len(m.edges), initial_direct_cuts=len(m.covers),
                separated=[], lp_solves=[], lp_dive=[], cost_before=current_cost)
+    if pricing_info is not None:
+        log["pricing"]=pricing_info
+    if dual_info is not None:
+        log["dual_bounds"]=dual_info
     guide_x,guide_y = m.x0,m.t0
     for k in range(a.cut_rounds+1):
         sol = m.solve()
@@ -420,7 +436,7 @@ def step(ins, incumbent, current_cost, a, seed):
     proposals={}
     if a.frontier:
         drops,proposals,free=frontier_block(m,feeders,drops,free,a.free)
-        log.update(frontier_paths=len(paths)-base_paths,frontier_drops=list(feeders),frontier_width=a.frontier)
+        log.update(frontier_paths=frontier_added,frontier_drops=list(feeders),frontier_width=a.frontier)
     best,bestcost,bestx = incumbent,current_cost,m.x0
     design = m.t0.copy()
 
@@ -526,10 +542,19 @@ def main(argv=None):
     ap.add_argument("--dive",type=int,default=3,help="fixed-design LP cancellation/swap attempts per step")
     ap.add_argument("--frontier",type=int,default=0,help="target this many expensive occupied arcs for new bypasses (0: off)")
     ap.add_argument("--trust-radius",type=int,default=0,help="limit total +/- truck moves in the final MIP from the best dive design (0: off)")
+    ap.add_argument("--pricing",type=int,default=0,help="paid-capacity routing LP + shortest-path pricing passes per step (0: off)")
+    ap.add_argument("--price-limit",type=int,default=144,help="total priced paths per step")
+    ap.add_argument("--price-drops",type=int,default=2,help="temporarily remove a truck on this many occupied edges (0-4)")
+    ap.add_argument("--price-spokes",type=int,default=0,help="additional one-truck feeder arcs allowed by the routing LP")
+    ap.add_argument("--dual-steps",type=int,default=0,help="add global Lagrangian detour columns from this many integer-checked price iterations")
+    ap.add_argument("--dual-pools",type=int,default=4,help="take detours from the best multipliers per segment")
     ap.add_argument("--allow-large",action="store_true",help="permit global path model above 60 offices")
     a=ap.parse_args(argv)
     if min(a.steps,a.hubs,a.two,a.free,a.cuts,a.cut_rounds,a.dive,a.trust_radius,a.frontier)<0 or min(a.radius,a.nodes,a.lp_iterations)<1:
         ap.error("bad search budgets")
+    if a.dual_steps<0 or a.dual_pools<1:ap.error("Invalid dual budget")
+    if a.pricing<0 or a.price_limit<1 or a.price_spokes<0 or not 0<=a.price_drops<=4:
+        ap.error("bad paid-capacity pricing budgets")
     if not 0<=a.seed<2147483647 or a.output.exists():
         ap.error("seed must be in [0,2147483647) and output must not exist")
     begun=time.monotonic(); ins=load_instance(a.instance)

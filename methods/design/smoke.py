@@ -100,5 +100,35 @@ def feeder_test():
             assert check["feasible"] and math.isclose(check["cost"],expected),check
 
 
+def pricing_test():
+    from pricing import add_priced_paths
+    # 0->4 can avoid its 100-cost trip on four already-paid legs. A path through
+    # THREE hubs is outside route_pool's normal one-/two-transfer alternatives.
+    with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent) as tmp:
+        folder=Path(tmp); chain=[(0,1),(1,2),(2,3),(3,4)]
+        special={e:8. for e in chain}; special[0,4]=100.
+        requests=[(a,b,12.) for a,b in chain]+[(0,4,5.)]
+        write(folder/"offices.csv",["office_id","transfer_price","transfer_max"],[(i,1,50) for i in range(5)])
+        write(folder/"reqs.csv",["src","dst","volume"],requests)
+        write(folder/"distance_matrix.csv",["src","dst","price"],
+              [(a,b,special.get((a,b),500.)) for a,b in itertools.permutations(range(5),2)])
+        start={(a,b):q for a,b,q in requests}; ins=d.load_instance(folder)
+        base=d.route_pool(ins,start,3,2,d.random.Random(1)); target=(0,1,2,3,4)
+        assert target not in base
+        priced,log=add_priced_paths(ins,start,base,d.C,rounds=2,limit=20,drops=1,
+                                    spoke_limit=0,lp_iterations=200,seed=1)
+        assert target in priced and log["passes"][0]["min_new_rc"] < -1.
+        assert log["added"]>0 and log["passes"][-1]["shortage_truckloads"][0] < 1e-8
+        seed=folder/"seed.csv"; write(seed,["src","dst","volume","path_nodes"],
+                                     [(a,b,q,[a,b]) for a,b,q in requests])
+        for passes,expected in ((0,132.),(2,47.)):
+            out=folder/f"priced{passes}.csv"
+            d.main(["--instance",str(folder),"--input",str(seed),"--output",str(out),
+                    "--steps","1","--seed","1","--nodes","1","--free","0","--dive","0",
+                    "--hubs","0","--two","0","--pricing",str(passes),"--price-limit","20",
+                    "--price-drops","1"])
+            result=d.evaluate(*ins,d.load_solution(out)); assert result["feasible"] and abs(result["cost"]-expected)<1e-6
+
+
 if __name__=="__main__":
-    cover_test(); mini(); feeder_test(); print("Integer envelopes, aggregate cut, full/restricted split, fallback, feeder splice and trust radius: OK.")
+    cover_test(); mini(); feeder_test(); pricing_test(); print("Integer envelopes, aggregate cut, full/restricted split, fallback, feeder splice, trust radius and dual-priced multi-hub path: OK.")

@@ -1,0 +1,103 @@
+[
+  {
+    "label": "priced",
+    "method": "design",
+    "initial": "portfolios/brepass3/solutions",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_1",
+      "Germany",
+      "20_nodes_7",
+      "Europe Russia"
+    ],
+    "args": [
+      "--allow-large",
+      "--seed",
+      "725",
+      "--steps",
+      "2",
+      "--hubs",
+      "4",
+      "--two",
+      "1",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "128",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "7000",
+      "--pricing",
+      "2",
+      "--price-limit",
+      "120",
+      "--price-drops",
+      "2",
+      "--price-spokes",
+      "4"
+    ]
+  },
+  {
+    "label": "control",
+    "method": "design",
+    "initial": "portfolios/brepass3/solutions",
+    "names": [
+      "30_nodes_2",
+      "50_nodes_1",
+      "Germany",
+      "20_nodes_7",
+      "Europe Russia"
+    ],
+    "args": [
+      "--allow-large",
+      "--seed",
+      "725",
+      "--steps",
+      "2",
+      "--hubs",
+      "4",
+      "--two",
+      "1",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "128",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "7000"
+    ]
+  },
+  {
+    "label": "iterative",
+    "method": "iterhub",
+    "initial": "portfolios/brepass3/solutions",
+    "names": [
+      "50_nodes_2",
+      "100_nodes_1",
+      "150_nodes_3",
+      "Europe Russia"
+    ],
+    "args": [
+      "--seed",
+      "91",
+      "--cycles",
+      "8",
+      "--steps",
+      "4",
+      "--edges",
+      "100",
+      "--nodes",
+      "2"
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "label": "hub100",
+    "method": "hubset",
+    "initial": "portfolios/windowfull1/solutions",
+    "names": [
+      "100_nodes_1",
+      "100_nodes_2",
+      "100_nodes_3"
+    ],
+    "args": [
+      "--width",
+      "2",
+      "--edges",
+      "120",
+      "--nodes",
+      "2",
+      "--seed",
+      "319",
+      "--steps",
+      "100"
+    ]
+  },
+  {
+    "label": "hub150",
+    "method": "hubset",
+    "initial": "portfolios/windowfull1/solutions",
+    "names": [
+      "150_nodes_1",
+      "150_nodes_2",
+      "150_nodes_3"
+    ],
+    "args": [
+      "--width",
+      "2",
+      "--edges",
+      "120",
+      "--nodes",
+      "2",
+      "--seed",
+      "319",
+      "--steps",
+      "150"
+    ]
+  }
+]

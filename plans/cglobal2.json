@@ -1,0 +1,69 @@
+[
+  {
+    "label": "c100",
+    "method": "design",
+    "initial": "portfolios/windowfull2/solutions",
+    "names": [
+      "Europe Russia",
+      "100_nodes_1",
+      "100_nodes_2",
+      "100_nodes_3"
+    ],
+    "args": [
+      "--allow-large",
+      "--seed",
+      "451",
+      "--steps",
+      "3",
+      "--hubs",
+      "3",
+      "--two",
+      "0",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "160",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "5000"
+    ]
+  },
+  {
+    "label": "c150",
+    "method": "design",
+    "initial": "portfolios/windowfull2/solutions",
+    "names": [
+      "150_nodes_1",
+      "150_nodes_2",
+      "150_nodes_3"
+    ],
+    "args": [
+      "--allow-large",
+      "--seed",
+      "451",
+      "--steps",
+      "2",
+      "--hubs",
+      "2",
+      "--two",
+      "0",
+      "--free",
+      "96",
+      "--nodes",
+      "1",
+      "--cut-rounds",
+      "1",
+      "--cuts",
+      "128",
+      "--dive",
+      "2",
+      "--lp-iterations",
+      "4000"
+    ]
+  }
+]

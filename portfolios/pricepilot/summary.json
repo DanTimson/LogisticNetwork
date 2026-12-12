@@ -1,0 +1,24 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "lab/portfolio.py",
+    "portfolios/pricepilot",
+    "portfolios/brepass3",
+    "experiments/pricepilot/priced",
+    "experiments/pricepilot/control",
+    "experiments/pricepilot/iterative"
+  ],
+  "created": "2026-12-12T08:18:29+03:00",
+  "inputs": [
+    "portfolios/brepass3",
+    "experiments/pricepilot/priced",
+    "experiments/pricepilot/control",
+    "experiments/pricepilot/iterative"
+  ],
+  "points": 100.12838757763976,
+  "tier": {
+    "A": 0.9920039130434782,
+    "B": 1.004252,
+    "C": 1.0075957142857144
+  }
+}

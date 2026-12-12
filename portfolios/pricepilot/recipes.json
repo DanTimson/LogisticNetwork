@@ -1,0 +1,5335 @@
+{
+  "100_nodes_1": {
+    "sha256": "72a16806b5e8481f751a5e11d31827e40baf2170023833cb39f8501a407e19e0",
+    "source": "experiments/pricepilot/iterative",
+    "stages": [
+      {
+        "args": [
+          "--seed",
+          "42",
+          "--pool-factor",
+          "1.04",
+          "--hubs",
+          "12",
+          "--sweeps",
+          "2"
+        ],
+        "config": "experiments/study1/config.json",
+        "max_rss_kib": 102292,
+        "method": "residual",
+        "receipt": "experiments/study1/residual/runs/100_nodes_1.json",
+        "seconds": 23.8745,
+        "sources": "experiments/study1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 88140,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/100_nodes_1.json",
+        "seconds": 37.4224,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 95184,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/100_nodes_1.json",
+        "seconds": 74.9775,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "259",
+          "--steps",
+          "1",
+          "--hubs",
+          "2",
+          "--two",
+          "0",
+          "--free",
+          "80",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "1",
+          "--lp-iterations",
+          "3200"
+        ],
+        "config": "experiments/aroundC1/config.json",
+        "max_rss_kib": 319560,
+        "method": "design",
+        "receipt": "experiments/aroundC1/globalC/runs/100_nodes_1.json",
+        "seconds": 45.579,
+        "sources": "experiments/aroundC1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "16",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 90848,
+        "method": "window",
+        "receipt": "experiments/neighborhood2/window/runs/100_nodes_1.json",
+        "seconds": 20.9542,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 86068,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window100/runs/100_nodes_1.json",
+        "seconds": 184.5684,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "100"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 74124,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub100/runs/100_nodes_1.json",
+        "seconds": 19.7924,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 91688,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window100/runs/100_nodes_1.json",
+        "seconds": 164.1402,
+        "sources": "experiments/windowfull2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "451",
+          "--steps",
+          "3",
+          "--hubs",
+          "3",
+          "--two",
+          "0",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "160",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "5000"
+        ],
+        "config": "experiments/cglobal2/config.json",
+        "max_rss_kib": 254512,
+        "method": "design",
+        "receipt": "experiments/cglobal2/c100/runs/100_nodes_1.json",
+        "seconds": 54.4334,
+        "sources": "experiments/cglobal2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "91",
+          "--cycles",
+          "8",
+          "--steps",
+          "4",
+          "--edges",
+          "100",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 86812,
+        "method": "iterhub",
+        "receipt": "experiments/pricepilot/iterative/runs/100_nodes_1.json",
+        "seconds": 7.4086,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "100_nodes_2": {
+    "sha256": "546e82473ca20447305687d117eb203761cc9751de0b0e6a51d098cae339c4b9",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 6588,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/100_nodes_2.json",
+        "seconds": 4.3622,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 91352,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/100_nodes_2.json",
+        "seconds": 93.2076,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 98388,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window100/runs/100_nodes_2.json",
+        "seconds": 262.3625,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "100"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 70884,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub100/runs/100_nodes_2.json",
+        "seconds": 21.7049,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 91672,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window100/runs/100_nodes_2.json",
+        "seconds": 210.4595,
+        "sources": "experiments/windowfull2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "451",
+          "--steps",
+          "3",
+          "--hubs",
+          "3",
+          "--two",
+          "0",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "160",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "5000"
+        ],
+        "config": "experiments/cglobal2/config.json",
+        "max_rss_kib": 357032,
+        "method": "design",
+        "receipt": "experiments/cglobal2/c100/runs/100_nodes_2.json",
+        "seconds": 72.8672,
+        "sources": "experiments/cglobal2/src"
+      }
+    ]
+  },
+  "100_nodes_3": {
+    "sha256": "82136a596d9f9dcc22f32f42e7fe8c0641e4038a74fba023d0739123ff32e3ef",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 6452,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/100_nodes_3.json",
+        "seconds": 8.3303,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 85844,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/100_nodes_3.json",
+        "seconds": 69.7866,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 94024,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window100/runs/100_nodes_3.json",
+        "seconds": 221.4217,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "100"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 72812,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub100/runs/100_nodes_3.json",
+        "seconds": 22.5487,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "200",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 94048,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window100/runs/100_nodes_3.json",
+        "seconds": 213.3409,
+        "sources": "experiments/windowfull2/src"
+      }
+    ]
+  },
+  "10_nodes_1": {
+    "sha256": "4d4a132c2fc01c91be0657da35b1c0b3e443963ac0e70857d777651972b5b5cd",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 41.736,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 86108,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_1.json",
+        "seconds": 74.4729,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "3",
+          "--hubs",
+          "9",
+          "--two",
+          "3",
+          "--free",
+          "0",
+          "--nodes",
+          "16",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 65472,
+        "method": "design",
+        "receipt": "experiments/design3/smallA/runs/10_nodes_1.json",
+        "seconds": 18.0042,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "10_nodes_10": {
+    "sha256": "f2e2d0d8c8bcefe8c7652150319d4bfc0468285c7852eb761d6054b6be3d8ef8",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 39.225,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      }
+    ]
+  },
+  "10_nodes_2": {
+    "sha256": "c1207648a4838373adc5abfaa781bb7884eb23907e936ba7fcd5fe1b627f9c4d",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 35.325,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 84712,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_2.json",
+        "seconds": 74.3282,
+        "sources": "experiments/refit1/src"
+      }
+    ]
+  },
+  "10_nodes_3": {
+    "sha256": "2fc23f5f21f024cf0b05f388d2403ce7484a710a133182b73402616383bb8cfd",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 43.594,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "1",
+          "--free",
+          "0",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 74740,
+        "method": "design",
+        "receipt": "experiments/design1/designA/runs/10_nodes_3.json",
+        "seconds": 9.2823,
+        "sources": "experiments/design1/src"
+      }
+    ]
+  },
+  "10_nodes_4": {
+    "sha256": "40b4a7f0dcfe1e46e8fc6a8ac6aa4947b4e4425270ddd79a0861e7076976aa57",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 38.214,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 82456,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_4.json",
+        "seconds": 67.5107,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "3",
+          "--hubs",
+          "9",
+          "--two",
+          "3",
+          "--free",
+          "0",
+          "--nodes",
+          "16",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 65268,
+        "method": "design",
+        "receipt": "experiments/design3/smallA/runs/10_nodes_4.json",
+        "seconds": 14.5573,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "10_nodes_5": {
+    "sha256": "f3fbd68ed471d84d9228cb5c078557cc8ddb848e34410396ecd02e4ab8a9e1fc",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 39.664,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 90368,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_5.json",
+        "seconds": 71.7006,
+        "sources": "experiments/refit1/src"
+      }
+    ]
+  },
+  "10_nodes_6": {
+    "sha256": "22836739aafac8a73d532e157a1cc3f3a1ff7b57f4e91e34d8cac1f29b34a65a",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 34.944,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 89620,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_6.json",
+        "seconds": 77.2453,
+        "sources": "experiments/refit1/src"
+      }
+    ]
+  },
+  "10_nodes_7": {
+    "sha256": "458c6ec63adb3776facda5c239d354fa3fb76e04c9cd87b030e0302c28d666a1",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 33.234,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      }
+    ]
+  },
+  "10_nodes_8": {
+    "sha256": "1b924d0e017e53d75141bfcd0299303957d5d9bdc9169e611d2c1b65a3d50e2f",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 32.214,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 82800,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_8.json",
+        "seconds": 66.2448,
+        "sources": "experiments/refit1/src"
+      }
+    ]
+  },
+  "10_nodes_9": {
+    "sha256": "551d783f5c0d044c042fe85eb0e102dd66941ed970de99517d43f5ee0a9ba753",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 34.804,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 82896,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/10_nodes_9.json",
+        "seconds": 66.1758,
+        "sources": "experiments/refit1/src"
+      }
+    ]
+  },
+  "150_nodes_1": {
+    "sha256": "5f2c3a2fa70d92223f4f794f47d5a794cea4cba3a33dc52abd4b3024370a9591",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 9528,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/150_nodes_1.json",
+        "seconds": 14.3105,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 99268,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/150_nodes_1.json",
+        "seconds": 83.5928,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 107128,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window150/runs/150_nodes_1.json",
+        "seconds": 328.6676,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "150"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 89616,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub150/runs/150_nodes_1.json",
+        "seconds": 60.6297,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 105964,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window150/runs/150_nodes_1.json",
+        "seconds": 269.1723,
+        "sources": "experiments/windowfull2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "451",
+          "--steps",
+          "2",
+          "--hubs",
+          "2",
+          "--two",
+          "0",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "4000"
+        ],
+        "config": "experiments/cglobal2/config.json",
+        "max_rss_kib": 444072,
+        "method": "design",
+        "receipt": "experiments/cglobal2/c150/runs/150_nodes_1.json",
+        "seconds": 74.3649,
+        "sources": "experiments/cglobal2/src"
+      }
+    ]
+  },
+  "150_nodes_2": {
+    "sha256": "cd19c54e3d6185d6f26e410f6661a6c47c69283a75e2a90e324320b03ec35cc8",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 10028,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/150_nodes_2.json",
+        "seconds": 11.4675,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 103924,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/150_nodes_2.json",
+        "seconds": 73.9938,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 108144,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window150/runs/150_nodes_2.json",
+        "seconds": 363.8503,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "150"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 88252,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub150/runs/150_nodes_2.json",
+        "seconds": 57.6809,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 101500,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window150/runs/150_nodes_2.json",
+        "seconds": 284.1613,
+        "sources": "experiments/windowfull2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "451",
+          "--steps",
+          "2",
+          "--hubs",
+          "2",
+          "--two",
+          "0",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "4000"
+        ],
+        "config": "experiments/cglobal2/config.json",
+        "max_rss_kib": 282656,
+        "method": "design",
+        "receipt": "experiments/cglobal2/c150/runs/150_nodes_2.json",
+        "seconds": 36.5881,
+        "sources": "experiments/cglobal2/src"
+      }
+    ]
+  },
+  "150_nodes_3": {
+    "sha256": "47447cb5cf40007776e82e08a6c968f2cdc07bfb9822930ac4f55690de3a6a4c",
+    "source": "experiments/pricepilot/iterative",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 9528,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/150_nodes_3.json",
+        "seconds": 12.3307,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 98160,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/150_nodes_3.json",
+        "seconds": 79.7314,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "16",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 98736,
+        "method": "window",
+        "receipt": "experiments/neighborhood2/window/runs/150_nodes_3.json",
+        "seconds": 17.707,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull1/config.json",
+        "max_rss_kib": 105172,
+        "method": "window",
+        "receipt": "experiments/windowfull1/window150/runs/150_nodes_3.json",
+        "seconds": 306.8609,
+        "sources": "experiments/windowfull1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "319",
+          "--steps",
+          "150"
+        ],
+        "config": "experiments/hubfull1/config.json",
+        "max_rss_kib": 89536,
+        "method": "hubset",
+        "receipt": "experiments/hubfull1/hub150/runs/150_nodes_3.json",
+        "seconds": 51.6278,
+        "sources": "experiments/hubfull1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "320",
+          "--steps",
+          "300",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/windowfull2/config.json",
+        "max_rss_kib": 101444,
+        "method": "window",
+        "receipt": "experiments/windowfull2/window150/runs/150_nodes_3.json",
+        "seconds": 253.9423,
+        "sources": "experiments/windowfull2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "91",
+          "--cycles",
+          "8",
+          "--steps",
+          "4",
+          "--edges",
+          "100",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 110488,
+        "method": "iterhub",
+        "receipt": "experiments/pricepilot/iterative/runs/150_nodes_3.json",
+        "seconds": 18.6763,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "20_nodes_1": {
+    "sha256": "f7d3fd8badabd75a7a5c0afdc98e34dc9c766e8d85cf7898ac487ec6452537fa",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 64.151,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 59828,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_1.json",
+        "seconds": 3.4729,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 122332,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_1.json",
+        "seconds": 367.0267,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 95712,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_1.json",
+        "seconds": 134.9575,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_2": {
+    "sha256": "da8ed4d996df6740c27b635160839ea429b32102921d93a1d942b084d973943d",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 70.171,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 74264,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_2.json",
+        "seconds": 17.3036,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 123496,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_2.json",
+        "seconds": 314.4658,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 100256,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_2.json",
+        "seconds": 130.4309,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_3": {
+    "sha256": "80bc7427f93aba5ea9a7460755c5127a8d6886b5fdccb5a6e38ee31ca2026f9f",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 75.009,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 60544,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_3.json",
+        "seconds": 3.1984,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 119448,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_3.json",
+        "seconds": 310.6085,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 102112,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_3.json",
+        "seconds": 89.7087,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_4": {
+    "sha256": "2a6a01b93562194e613e76ada824773528967f1a21f61371343626fac3898e11",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 81.282,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 95876,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_4.json",
+        "seconds": 120.3979,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 118016,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_4.json",
+        "seconds": 379.9881,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 101436,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_4.json",
+        "seconds": 75.9717,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_5": {
+    "sha256": "ebeae148c0944202b805dcf074fd65f16114b945691cbdde18ee1b899195d626",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 83.386,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61820,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_5.json",
+        "seconds": 3.9503,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 125788,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_5.json",
+        "seconds": 417.0659,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 102788,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_5.json",
+        "seconds": 111.8661,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_6": {
+    "sha256": "d0aec625a47e43fc6c2b81e2707c303352046e8583e91d53d49c1a59f30d83db",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 78.175,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 64068,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/20_nodes_6.json",
+        "seconds": 8.152,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 123720,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_6.json",
+        "seconds": 296.4974,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 93436,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_6.json",
+        "seconds": 82.8784,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "20_nodes_7": {
+    "sha256": "81976e7796c363d43b328d58595758975531b8f56033b2461258b9e0d756d597",
+    "source": "experiments/pricepilot/priced",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 76.361,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 57904,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/20_nodes_7.json",
+        "seconds": 2.4508,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "1",
+          "--free",
+          "0",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 103976,
+        "method": "design",
+        "receipt": "experiments/design1/designA/runs/20_nodes_7.json",
+        "seconds": 62.5822,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 118164,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/20_nodes_7.json",
+        "seconds": 332.7456,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--tries",
+          "32",
+          "--hubs",
+          "7",
+          "--extra",
+          "2",
+          "--iterations",
+          "3500"
+        ],
+        "config": "experiments/aroundC1/config.json",
+        "max_rss_kib": 58088,
+        "method": "trucklp",
+        "receipt": "experiments/aroundC1/priceLP/runs/20_nodes_7.json",
+        "seconds": 6.983,
+        "sources": "experiments/aroundC1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 96832,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/20_nodes_7.json",
+        "seconds": 111.5475,
+        "sources": "experiments/design3/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "725",
+          "--steps",
+          "2",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "7000",
+          "--pricing",
+          "2",
+          "--price-limit",
+          "120",
+          "--price-drops",
+          "2",
+          "--price-spokes",
+          "4"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 88108,
+        "method": "design",
+        "receipt": "experiments/pricepilot/priced/runs/20_nodes_7.json",
+        "seconds": 20.9985,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "30_nodes_1": {
+    "sha256": "18a621fd4b7759a9fe10cccdd317ee8bac942a830f60fc67005f9e8ed6f1a543",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 173.466,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61340,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_1.json",
+        "seconds": 4.987,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 116664,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_1.json",
+        "seconds": 553.314,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 158376,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_1.json",
+        "seconds": 131.3768,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 185276,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_1.json",
+        "seconds": 535.9253,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "30_nodes_2": {
+    "sha256": "c660cc402eca4313415e5c0dd8ff14b49b75ebc52d3d16f158013c41fcc4ba40",
+    "source": "experiments/pricepilot/priced",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 207.178,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 58980,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/30_nodes_2.json",
+        "seconds": 2.6314,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "1",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "80",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 90240,
+        "method": "design",
+        "receipt": "experiments/design1/designB/runs/30_nodes_2.json",
+        "seconds": 25.7442,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61060,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_2.json",
+        "seconds": 3.6724,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 109268,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_2.json",
+        "seconds": 366.25,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 143288,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_2.json",
+        "seconds": 155.4874,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--tries",
+          "32",
+          "--hubs",
+          "7",
+          "--extra",
+          "2",
+          "--iterations",
+          "3500"
+        ],
+        "config": "experiments/aroundC1/config.json",
+        "max_rss_kib": 66472,
+        "method": "trucklp",
+        "receipt": "experiments/aroundC1/priceLP/runs/30_nodes_2.json",
+        "seconds": 48.2325,
+        "sources": "experiments/aroundC1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 163476,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_2.json",
+        "seconds": 363.399,
+        "sources": "experiments/brepass3/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "725",
+          "--steps",
+          "2",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "7000",
+          "--pricing",
+          "2",
+          "--price-limit",
+          "120",
+          "--price-drops",
+          "2",
+          "--price-spokes",
+          "4"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 94616,
+        "method": "design",
+        "receipt": "experiments/pricepilot/priced/runs/30_nodes_2.json",
+        "seconds": 27.2013,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "30_nodes_3": {
+    "sha256": "e2d325d558809005aa8c74b2915e1044ebaf69400229180723365c922e9e8cc2",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 206.889,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 63520,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_3.json",
+        "seconds": 7.0687,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 129368,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_3.json",
+        "seconds": 422.0116,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 126880,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_3.json",
+        "seconds": 96.7553,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 159016,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_3.json",
+        "seconds": 396.6426,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "30_nodes_4": {
+    "sha256": "a88acce5f0cba07f0e32067cebbbf7cb614c60e931d7a67d1c6ec429c83b297f",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 197.688,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 63736,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_4.json",
+        "seconds": 7.5062,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 115944,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_4.json",
+        "seconds": 394.2668,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 132724,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_4.json",
+        "seconds": 139.3654,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 147988,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_4.json",
+        "seconds": 361.7985,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "30_nodes_5": {
+    "sha256": "65e5dcdea1dcab3f20f42e505a012d6b558092f8e78a9c01af9636cce74cbda9",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 211.969,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "1",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "80",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 92616,
+        "method": "design",
+        "receipt": "experiments/design1/designB/runs/30_nodes_5.json",
+        "seconds": 25.465,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 110704,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_5.json",
+        "seconds": 282.5935,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 145996,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_5.json",
+        "seconds": 97.9589,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "274",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "120",
+          "--radius",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 104340,
+        "method": "design",
+        "receipt": "experiments/neighborhood2/control/runs/30_nodes_5.json",
+        "seconds": 75.1205,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 159672,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_5.json",
+        "seconds": 344.9053,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "30_nodes_6": {
+    "sha256": "1d292bf8bd7a167f194ef2922084535923d624b099534dbf5226d0c4629a6403",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 208.401,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61132,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_6.json",
+        "seconds": 3.8645,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 115628,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_6.json",
+        "seconds": 378.9319,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 172420,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_6.json",
+        "seconds": 132.6971,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 161784,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_6.json",
+        "seconds": 400.0874,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "30_nodes_7": {
+    "sha256": "b23adc295cb5f3af49ef2dca7c412793462b4e555ce02a1a9afd315fa6cdb138",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 219.55,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61728,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/30_nodes_7.json",
+        "seconds": 7.9015,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 126220,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/30_nodes_7.json",
+        "seconds": 386.4371,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 131952,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/30_nodes_7.json",
+        "seconds": 151.7121,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 170736,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/30_nodes_7.json",
+        "seconds": 456.2179,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "50_nodes_1": {
+    "sha256": "05f6b33adcfead5d4dd28f949ea9d46d4886a1b765d74f4234b926bfa3b2e7e9",
+    "source": "experiments/pricepilot/priced",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 136.545,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 77036,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/50_nodes_1.json",
+        "seconds": 10.9893,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 110532,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/50_nodes_1.json",
+        "seconds": 205.6985,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 273152,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/50_nodes_1.json",
+        "seconds": 329.7762,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 160828,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/50_nodes_1.json",
+        "seconds": 407.027,
+        "sources": "experiments/brepass3/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "725",
+          "--steps",
+          "2",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "7000",
+          "--pricing",
+          "2",
+          "--price-limit",
+          "120",
+          "--price-drops",
+          "2",
+          "--price-spokes",
+          "4"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 145108,
+        "method": "design",
+        "receipt": "experiments/pricepilot/priced/runs/50_nodes_1.json",
+        "seconds": 42.1765,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "50_nodes_2": {
+    "sha256": "3ca6d06b817d3221051eda7e8951010632ba8e4f86089d694862084eb879b042",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4984,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/50_nodes_2.json",
+        "seconds": 1.4282,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 86004,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/50_nodes_2.json",
+        "seconds": 21.2573,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "1",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "80",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 156248,
+        "method": "design",
+        "receipt": "experiments/design1/designB/runs/50_nodes_2.json",
+        "seconds": 52.5651,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 72404,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/50_nodes_2.json",
+        "seconds": 13.8813,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 113620,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/50_nodes_2.json",
+        "seconds": 236.5924,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 246584,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/50_nodes_2.json",
+        "seconds": 181.5515,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--tries",
+          "32",
+          "--hubs",
+          "7",
+          "--extra",
+          "2",
+          "--iterations",
+          "3500"
+        ],
+        "config": "experiments/aroundC1/config.json",
+        "max_rss_kib": 88216,
+        "method": "trucklp",
+        "receipt": "experiments/aroundC1/priceLP/runs/50_nodes_2.json",
+        "seconds": 118.065,
+        "sources": "experiments/aroundC1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "274",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "120",
+          "--radius",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 247804,
+        "method": "design",
+        "receipt": "experiments/neighborhood2/control/runs/50_nodes_2.json",
+        "seconds": 134.1374,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 271092,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/50_nodes_2.json",
+        "seconds": 405.9343,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "50_nodes_3": {
+    "sha256": "4c1a545ea7330906c07235c4ff54dfc466e938939a761db8eb505c8d93395aa6",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 123.684,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 67024,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/50_nodes_3.json",
+        "seconds": 8.2579,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 69480,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/50_nodes_3.json",
+        "seconds": 9.6485,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 119260,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/50_nodes_3.json",
+        "seconds": 221.2838,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 146420,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/50_nodes_3.json",
+        "seconds": 226.7384,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "274",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "120",
+          "--radius",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "12000",
+          "--frontier",
+          "12",
+          "--trust-radius",
+          "16"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 176420,
+        "method": "design",
+        "receipt": "experiments/neighborhood2/frontier/runs/50_nodes_3.json",
+        "seconds": 149.4285,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 253796,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/50_nodes_3.json",
+        "seconds": 572.4169,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "50_nodes_4": {
+    "sha256": "351b88a7885c81873cc6936c49bb8b78f7efa94ef7d419262bedbfeb2e4aa8ec",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 185.583,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 20
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 81820,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/50_nodes_4.json",
+        "seconds": 38.8006,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 137920,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/50_nodes_4.json",
+        "seconds": 296.1722,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 250052,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/50_nodes_4.json",
+        "seconds": 562.7907,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 286164,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/50_nodes_4.json",
+        "seconds": 1671.5858,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "50_nodes_5": {
+    "sha256": "b204bd6bbea391c9833018c3b53a019f8edad1db658e604a7557e935a3e534c7",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4852,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/50_nodes_5.json",
+        "seconds": 0.9201,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 87308,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/50_nodes_5.json",
+        "seconds": 32.9437,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 123816,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/50_nodes_5.json",
+        "seconds": 218.169,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 266796,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/50_nodes_5.json",
+        "seconds": 332.4633,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "16",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 65368,
+        "method": "window",
+        "receipt": "experiments/neighborhood2/window/runs/50_nodes_5.json",
+        "seconds": 5.6982,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 280544,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/50_nodes_5.json",
+        "seconds": 556.194,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Belgium": {
+    "sha256": "fa02b9a1af707aacfafa4659d29fb61d963187787996ad09139f884c385ecec5",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 57.337,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "1",
+          "--free",
+          "0",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 76496,
+        "method": "design",
+        "receipt": "experiments/design1/designA/runs/Belgium.json",
+        "seconds": 19.5007,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 59156,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Belgium.json",
+        "seconds": 1.8955,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 116472,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Belgium.json",
+        "seconds": 229.7383,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 78904,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/Belgium.json",
+        "seconds": 43.9351,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "California_USA": {
+    "sha256": "2cdc2a0fc98701aca7998409e57d286096fca297dc15600d8f7e6d09dfa71174",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4844,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/California_USA.json",
+        "seconds": 2.9446,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 106872,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/California_USA.json",
+        "seconds": 377.5818,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 202788,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/California_USA.json",
+        "seconds": 268.163,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 221460,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/California_USA.json",
+        "seconds": 997.6084,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Denmark": {
+    "sha256": "6e49c24b54e4b3992c094f15095ca5c740f01cdf79d8a9f57bfe0225000a86e4",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 41.874,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 89416,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Denmark.json",
+        "seconds": 85.8824,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "3",
+          "--hubs",
+          "9",
+          "--two",
+          "3",
+          "--free",
+          "0",
+          "--nodes",
+          "16",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 70192,
+        "method": "design",
+        "receipt": "experiments/design3/smallA/runs/Denmark.json",
+        "seconds": 16.0092,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "Europe Russia": {
+    "sha256": "4c39cc28542355acbf058e41ca39f90b452684a0f17938669aad552e6685dce3",
+    "source": "experiments/pricepilot/priced",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 7472,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/Europe Russia.json",
+        "seconds": 27.7803,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "20",
+          "--edges",
+          "100",
+          "--width",
+          "2",
+          "--nodes",
+          "2"
+        ],
+        "config": "experiments/hub1/config.json",
+        "max_rss_kib": 92252,
+        "method": "hubset",
+        "receipt": "experiments/hub1/hubpair/runs/Europe Russia.json",
+        "seconds": 43.9529,
+        "sources": "experiments/hub1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "2",
+          "--edges",
+          "120",
+          "--nodes",
+          "2",
+          "--seed",
+          "317",
+          "--steps",
+          "120"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 104856,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub2/runs/Europe Russia.json",
+        "seconds": 252.3954,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "259",
+          "--steps",
+          "1",
+          "--hubs",
+          "2",
+          "--two",
+          "0",
+          "--free",
+          "80",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "1",
+          "--lp-iterations",
+          "3200"
+        ],
+        "config": "experiments/aroundC1/config.json",
+        "max_rss_kib": 235824,
+        "method": "design",
+        "receipt": "experiments/aroundC1/globalC/runs/Europe Russia.json",
+        "seconds": 221.8427,
+        "sources": "experiments/aroundC1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "318",
+          "--steps",
+          "16",
+          "--size",
+          "180",
+          "--hubs",
+          "6",
+          "--target-hubs",
+          "2",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cuts",
+          "128"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 79852,
+        "method": "window",
+        "receipt": "experiments/neighborhood2/window/runs/Europe Russia.json",
+        "seconds": 13.8947,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "451",
+          "--steps",
+          "3",
+          "--hubs",
+          "3",
+          "--two",
+          "0",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "160",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "5000"
+        ],
+        "config": "experiments/cglobal2/config.json",
+        "max_rss_kib": 241960,
+        "method": "design",
+        "receipt": "experiments/cglobal2/c100/runs/Europe Russia.json",
+        "seconds": 397.6272,
+        "sources": "experiments/cglobal2/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "725",
+          "--steps",
+          "2",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "7000",
+          "--pricing",
+          "2",
+          "--price-limit",
+          "120",
+          "--price-drops",
+          "2",
+          "--price-spokes",
+          "4"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 500088,
+        "method": "design",
+        "receipt": "experiments/pricepilot/priced/runs/Europe Russia.json",
+        "seconds": 812.3999,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "Georgia_USA": {
+    "sha256": "11f2d48b5957223863ed99df40c803504ba98b9cbf098644edb3fcc05686d2a6",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 88.096,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 61984,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Georgia_USA.json",
+        "seconds": 3.1492,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 124232,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Georgia_USA.json",
+        "seconds": 416.4669,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 114628,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/Georgia_USA.json",
+        "seconds": 135.8813,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "Germany": {
+    "sha256": "96afcb3806f81ce1c17751172d3bf165ccb264a52d1daeb440d9f19ad1550386",
+    "source": "experiments/pricepilot/priced",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 5108,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/Germany.json",
+        "seconds": 3.971,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 87804,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Germany.json",
+        "seconds": 112.682,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 124716,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/Germany.json",
+        "seconds": 380.619,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 241876,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Germany.json",
+        "seconds": 576.4915,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "274",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "120",
+          "--radius",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/neighborhood2/config.json",
+        "max_rss_kib": 214772,
+        "method": "design",
+        "receipt": "experiments/neighborhood2/control/runs/Germany.json",
+        "seconds": 336.9155,
+        "sources": "experiments/neighborhood2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 238992,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Germany.json",
+        "seconds": 1077.4126,
+        "sources": "experiments/brepass3/src"
+      },
+      {
+        "args": [
+          "--allow-large",
+          "--seed",
+          "725",
+          "--steps",
+          "2",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "128",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "7000",
+          "--pricing",
+          "2",
+          "--price-limit",
+          "120",
+          "--price-drops",
+          "2",
+          "--price-spokes",
+          "4"
+        ],
+        "config": "experiments/pricepilot/config.json",
+        "max_rss_kib": 177488,
+        "method": "design",
+        "receipt": "experiments/pricepilot/priced/runs/Germany.json",
+        "seconds": 111.5621,
+        "sources": "experiments/pricepilot/src"
+      }
+    ]
+  },
+  "Hungary": {
+    "sha256": "52e652ca3ca5ff5321f474c566cc46813cb996c6046823bd263e7ae4b38c523c",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 59.988,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--seed",
+          "142",
+          "--steps",
+          "2",
+          "--nodes",
+          "3",
+          "--hubs",
+          "5",
+          "--two",
+          "1",
+          "--free",
+          "0",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2"
+        ],
+        "config": "experiments/design1/config.json",
+        "max_rss_kib": 91804,
+        "method": "design",
+        "receipt": "experiments/design1/designA/runs/Hungary.json",
+        "seconds": 64.0668,
+        "sources": "experiments/design1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 56992,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Hungary.json",
+        "seconds": 1.2891,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 114432,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Hungary.json",
+        "seconds": 256.4028,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 84420,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/Hungary.json",
+        "seconds": 56.9743,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "Illinois_USA": {
+    "sha256": "5c9424fbbb1bc26a3d63b98316d4ee617a06e4d38a89904ba60585b069606371",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4480,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/Illinois_USA.json",
+        "seconds": 1.0004,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 72688,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Illinois_USA.json",
+        "seconds": 20.6852,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 123756,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/Illinois_USA.json",
+        "seconds": 510.3991,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 118668,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Illinois_USA.json",
+        "seconds": 44.9452,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 156336,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Illinois_USA.json",
+        "seconds": 169.0166,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Italy": {
+    "sha256": "99720137f0428773971f0b1d6ee2805846b4d10c6a582bb301f33cf0d3e78639",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "42",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4980,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute42/runs/Italy.json",
+        "seconds": 3.2382,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 86516,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Italy.json",
+        "seconds": 149.2937,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 259948,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Italy.json",
+        "seconds": 468.4603,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 244328,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Italy.json",
+        "seconds": 1142.4363,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Netherlands": {
+    "sha256": "e971814090285cc340e6f1511a48e05d0dcbe488eca0182cda1a5d83202692b9",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 61.698,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 63436,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Netherlands.json",
+        "seconds": 8.2105,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 113024,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Netherlands.json",
+        "seconds": 265.4829,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 102140,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/Netherlands.json",
+        "seconds": 76.1666,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "Ohio_USA": {
+    "sha256": "d0a81f449ba013dfd542f9e768aa19d36541beccc21a427138fc7bfab87cceb7",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "method": "legacy",
+        "receipt": "experiments/round10/final/work/summary.csv",
+        "seconds": 79.083,
+        "sources": "experiments/round10/initial-tree.tar.gz",
+        "steps": 10
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 60364,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Ohio_USA.json",
+        "seconds": 3.1927,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "140",
+          "--steps",
+          "20",
+          "--nodes",
+          "4",
+          "--seed",
+          "87",
+          "--blocks",
+          "old"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 129236,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsA/runs/Ohio_USA.json",
+        "seconds": 413.8867,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "671",
+          "--steps",
+          "6",
+          "--hubs",
+          "5",
+          "--two",
+          "2",
+          "--free",
+          "72",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design3/config.json",
+        "max_rss_kib": 108088,
+        "method": "design",
+        "receipt": "experiments/design3/globalA/runs/Ohio_USA.json",
+        "seconds": 108.7976,
+        "sources": "experiments/design3/src"
+      }
+    ]
+  },
+  "Spain": {
+    "sha256": "7e8a38088342eb64ea5dbeec9a3e2bb7d51dbdb56d0daad0aa2df9bc5ba2ec31",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 5500,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/Spain.json",
+        "seconds": 5.6015,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 103636,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Spain.json",
+        "seconds": 165.3034,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 269976,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Spain.json",
+        "seconds": 783.9323,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 393552,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Spain.json",
+        "seconds": 2375.7739,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Sweden": {
+    "sha256": "445b982e294218fd8b826bf08cff93821f5f9b4b9c9e671f67efe095b3fd2f50",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 5096,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/Sweden.json",
+        "seconds": 4.9243,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 101712,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Sweden.json",
+        "seconds": 316.6537,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 192360,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Sweden.json",
+        "seconds": 453.3837,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 243408,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Sweden.json",
+        "seconds": 1533.4017,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "Texas_USA": {
+    "sha256": "37ba64418621203e271ee5fd7dad095557e278184637b66d23ca99e183e72f25",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 5372,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/Texas_USA.json",
+        "seconds": 5.7377,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 93816,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/Texas_USA.json",
+        "seconds": 165.0446,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 242252,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/Texas_USA.json",
+        "seconds": 521.2591,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 339268,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/Texas_USA.json",
+        "seconds": 1434.5595,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  },
+  "United Kingdom": {
+    "sha256": "2754957b35c44ff9917f7fc295d2ff35cd775b008a6ff41bd03f8a24fcc120ff",
+    "source": "portfolios/brepass3",
+    "stages": [
+      {
+        "args": [
+          "131",
+          "15"
+        ],
+        "config": "experiments/broad1/config.json",
+        "max_rss_kib": 4968,
+        "method": "reroute",
+        "receipt": "experiments/broad1/reroute131/runs/United Kingdom.json",
+        "seconds": 3.8608,
+        "sources": "experiments/broad1/src"
+      },
+      {
+        "args": [
+          "--width",
+          "3",
+          "--edges",
+          "120",
+          "--nodes",
+          "3",
+          "--seed",
+          "317",
+          "--steps",
+          "60"
+        ],
+        "config": "experiments/hubwide/config.json",
+        "max_rss_kib": 91064,
+        "method": "hubset",
+        "receipt": "experiments/hubwide/hub3/runs/United Kingdom.json",
+        "seconds": 313.235,
+        "sources": "experiments/hubwide/src"
+      },
+      {
+        "args": [
+          "--size",
+          "120",
+          "--steps",
+          "40",
+          "--nodes",
+          "2",
+          "--seed",
+          "87",
+          "--blocks",
+          "alternate"
+        ],
+        "config": "experiments/refit1/config.json",
+        "max_rss_kib": 142784,
+        "method": "lns",
+        "receipt": "experiments/refit1/lnsB/runs/United Kingdom.json",
+        "seconds": 686.3298,
+        "sources": "experiments/refit1/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "713",
+          "--steps",
+          "5",
+          "--hubs",
+          "4",
+          "--two",
+          "1",
+          "--free",
+          "96",
+          "--nodes",
+          "1",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "2",
+          "--lp-iterations",
+          "12000"
+        ],
+        "config": "experiments/design2/config.json",
+        "max_rss_kib": 200304,
+        "method": "design",
+        "receipt": "experiments/design2/globalB/runs/United Kingdom.json",
+        "seconds": 428.1949,
+        "sources": "experiments/design2/src"
+      },
+      {
+        "args": [
+          "--seed",
+          "417",
+          "--steps",
+          "6",
+          "--hubs",
+          "6",
+          "--two",
+          "2",
+          "--free",
+          "128",
+          "--nodes",
+          "2",
+          "--cut-rounds",
+          "1",
+          "--cuts",
+          "256",
+          "--dive",
+          "4",
+          "--lp-iterations",
+          "15000"
+        ],
+        "config": "experiments/brepass3/config.json",
+        "max_rss_kib": 241956,
+        "method": "design",
+        "receipt": "experiments/brepass3/global/runs/United Kingdom.json",
+        "seconds": 1062.012,
+        "sources": "experiments/brepass3/src"
+      }
+    ]
+  }
+}

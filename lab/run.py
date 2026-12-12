@@ -22,7 +22,7 @@ sys.path.insert(0, str(CONTEST))
 from validator import evaluate, load_solution, load_instance
 
 ENV = dict(OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1', PYTHONHASHSEED='0', PYTHONDONTWRITEBYTECODE='1', LC_ALL='C')
-SRC = {'block':'methods/block/block.py', 'star':'methods/star/star.py', 'hubset':'methods/hubset/hubset.py', 'design':'methods/design/design.py', 'lns':'methods/lns/lns.py', 'trucklp':'methods/trucklp/cancel.py', 'residual':'methods/residual/plan.py', 'feeder':'methods/feeder/feeder.py', 'reroute':'methods/reroute/reroute.cpp', 'shake':'methods/shake/shake.cpp', 'window':'methods/window/window.py'}
+SRC = {'block':'methods/block/block.py', 'star':'methods/star/star.py', 'hubset':'methods/hubset/hubset.py', 'design':'methods/design/design.py', 'lns':'methods/lns/lns.py', 'trucklp':'methods/trucklp/cancel.py', 'residual':'methods/residual/plan.py', 'feeder':'methods/feeder/feeder.py', 'reroute':'methods/reroute/reroute.cpp', 'shake':'methods/shake/shake.cpp', 'window':'methods/window/window.py', 'iterhub':'methods/iterhub/iterhub.py'}
 REFS = {r['name']: r for r in csv.DictReader(open(CONTEST / 'reference_values.csv'))}
 
 
@@ -59,6 +59,10 @@ def source_files(methods):
     srcs = [SRC[k] for k in sorted(methods)]
     if 'window' in methods and SRC['design'] not in srcs:
         srcs.append(SRC['design'])
+    if SRC['design'] in srcs:
+        srcs.extend(['methods/design/pricing.py','methods/design/dual_bounds.py'])
+    if 'iterhub' in methods and SRC['hubset'] not in srcs:
+        srcs.append(SRC['hubset'])
     if 'shake' in methods and SRC['reroute'] not in srcs:
         srcs.append(SRC['reroute'])
     return srcs + (['improve.py'] if 'lns' in methods else []) + ['contest/validator.py','contest/score.py','lab/run.py','requirements.txt']
@@ -97,7 +101,7 @@ def method_cmd(snap, method, name, args, candidate, initial_file):
             raise ValueError(f'{method} starts from raw data')
         return [str(snap/method), folder, str(candidate), *args]
     cmd = [sys.executable, str(snap/SRC[method]), '--instance', folder, '--output', str(candidate)]
-    if method in ('block','star','hubset','design','lns','trucklp','window'):
+    if method in ('block','star','hubset','design','lns','trucklp','window','iterhub'):
         if initial_file is None:
             raise ValueError(f'{method} requires --input')
         cmd += ['--input', str(initial_file)]

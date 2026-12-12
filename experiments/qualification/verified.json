@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "93e85e6dae96af75e8c773b09b35b00080cda768dbaf530f8da6f44f260fc885",
+  "byte_identical": 50,
+  "expected": 100.08366014492753,
+  "finished": "2026-12-12T07:59:07+03:00",
+  "portfolio": "portfolios/brepass3",
+  "recipes_sha256": "4d84d45675dd36db970ea2368d2f77ff6c6d52bf68630813cf3fc4d027881c9e",
+  "regenerated": 100.08366014492753,
+  "relative_difference": 0.0,
+  "replay": "replays/brepass3-qualification"
+}

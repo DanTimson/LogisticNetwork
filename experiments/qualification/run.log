@@ -1,0 +1,16 @@
+2026-12-12T02:21:23+03:00 ['/home/dantimson/LogisticNetwork/.venv/bin/python', '-B', '/home/dantimson/LogisticNetwork/lab/bundle.py', '/home/dantimson/LogisticNetwork/portfolios/brepass3', '/home/dantimson/LogisticNetwork/experiments/qualification/brepass3.tar.gz']
+50 networks; 711 source, data and result files; 12047820 bytes; 93e85e6dae96af75e8c773b09b35b00080cda768dbaf530f8da6f44f260fc885
+2026-12-12T02:21:24+03:00 ['/usr/bin/time', '-v', '-a', '-o', '/home/dantimson/LogisticNetwork/experiments/qualification/time.txt', '/home/dantimson/LogisticNetwork/.venv/bin/python', '-B', '/home/dantimson/LogisticNetwork/lab/replay.py', '/home/dantimson/LogisticNetwork/portfolios/brepass3', '/home/dantimson/LogisticNetwork/replays/brepass3-qualification', '--workers', '2']
+Replay: 50 cases, 2 workers, /home/dantimson/LogisticNetwork/replays/brepass3-qualification
+Replay: 17/50 cases complete
+Replay: 24/50 cases complete
+Replay: 29/50 cases complete
+Replay: 32/50 cases complete
+Replay: 34/50 cases complete
+Replay: 36/50 cases complete
+Replay: 39/50 cases complete
+Replay: 41/50 cases complete
+Replay: 43/50 cases complete
+Replay: 48/50 cases complete
+50 revalidated; 50 byte identical
+100.08366 -> 100.08366 points, difference 0.0000%
